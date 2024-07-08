@@ -4,10 +4,9 @@
   - **Events** `on:`
   - **Jobs** `jobs:`
     - **Steps** `steps:`
-      - **Actions** `uses:`
-      - **Scripts** `run:`
+      - **Actions**
 
-## [Event](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows)
+## [Event](https://docs.github.com/actions/using-workflows/events-that-trigger-workflows)
 
 ## Job
 
@@ -16,3 +15,8 @@
 ## Step
 
 - sequential execution
+
+## [Action](https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions)
+
+- **Action** `uses:`
+- **Script** `run:`
