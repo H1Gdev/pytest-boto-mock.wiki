@@ -1,15 +1,15 @@
 # [GitHub Actions](https://docs.github.com/actions)
 
-- **Workflows** (`.github/workflows/*.yaml`)
-  - **Events**
-  - **Jobs**
-    - **Steps**
+- **Workflows** `.github/workflows/*.yaml`
+  - **Events** `on:`
+  - **Jobs** `jobs:`
+    - **Steps** `steps:`
 
 ## [Event](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows)
 
 ## Job
 
-- **Runner**
+- **Runner** `runs-on:`
 
 ## Step
 
