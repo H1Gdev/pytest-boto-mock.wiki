@@ -1,6 +1,6 @@
 # [GitHub Actions](https://docs.github.com/actions)
 
 - Events
-- Workflows
+- Workflows (`.github/workflows/*.yaml`)
   - Jobs
     - Steps
