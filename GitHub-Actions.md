@@ -4,6 +4,7 @@
   - **Events** `on:`
   - **Jobs** `jobs:`
     - **Steps** `steps:`
+      - **Actions**
 
 ## [Event](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows)
 
