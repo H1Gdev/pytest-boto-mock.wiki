@@ -1,1 +1,4 @@
-Welcome to the pytest-boto-mock wiki!
+```bash
+pip install tox
+pip install pytest-only
+```
