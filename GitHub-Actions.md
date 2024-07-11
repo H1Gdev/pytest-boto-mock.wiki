@@ -20,3 +20,10 @@
 
 - **Action** `uses:`
 - **Script** `run:`
+
+## [Variable](https://docs.github.com/actions/learn-github-actions/variables)
+
+- Environment variables
+  - Workflow
+  - Job
+  - Step
