@@ -1,10 +1,11 @@
 # [GitHub Actions](https://docs.github.com/actions)
 
 - **Workflows** `.github/workflows/*.yaml`
-  - **Events** `on:`
-  - **Jobs** `jobs:`
-    - **Steps** `steps:`
-      - **Actions**
+  - [Events](#event) `on:`
+  - [Jobs](#job) `jobs:`
+    - [Steps](#step) `steps:`
+      - [Actions](#action)
+  - [Contexts](#context) `${{ <context> }}`
 
 ## [Event](https://docs.github.com/actions/using-workflows/events-that-trigger-workflows)
 
@@ -23,6 +24,8 @@ Search from [Marketplace](https://github.com/marketplace?type=actions).
 
 - **Action** `uses:`
 - **Script** `run:`
+
+## [Context](https://docs.github.com/actions/learn-github-actions/contexts)
 
 ## [Variable](https://docs.github.com/actions/learn-github-actions/variables)
 
