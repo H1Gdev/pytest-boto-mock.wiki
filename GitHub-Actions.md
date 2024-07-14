@@ -14,7 +14,10 @@
 - run in _parallel_ by default. (if sequentially, use `needs:`)
 - **Runner** `runs-on:`
   - [GitHub-hosted runners](https://docs.github.com/actions/using-github-hosted-runners/about-github-hosted-runners/about-github-hosted-runners)
-- Artifact
+- **Outputs** `outputs:`
+- Artifacts
+  - [actions/upload-artifact](https://github.com/actions/upload-artifact)
+  - [actions/download-artifact](https://github.com/actions/download-artifact)
 
 ## Step
 
