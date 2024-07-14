@@ -11,13 +11,13 @@
 
 ## Job
 
-- parallel execution by default `needs:`
+- run in _parallel_ by default. (if sequentially, use `needs:`)
 - **Runner** `runs-on:`
   - [GitHub-hosted runners](https://docs.github.com/actions/using-github-hosted-runners/about-github-hosted-runners/about-github-hosted-runners)
 
 ## Step
 
-- sequential execution
+- run _sequentially_.
 
 ## [Action](https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions)
 
