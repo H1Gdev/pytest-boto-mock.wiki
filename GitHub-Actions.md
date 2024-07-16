@@ -33,7 +33,12 @@ Search from [Marketplace](https://github.com/marketplace?type=actions).
 
 ## [Context](https://docs.github.com/actions/learn-github-actions/contexts)
 
-- `vars` are plain, `secrets` are masked.
+- **Environment** `environment:`
+  - [Settings]`/settings/environments`
+- `secrets` (masked)
+  - [Settings]`/settings/secrets/actions`
+- `vars` (plain)
+  - [Settings]`/settings/variables/actions`
 
 ## [Variable](https://docs.github.com/actions/learn-github-actions/variables)
 
