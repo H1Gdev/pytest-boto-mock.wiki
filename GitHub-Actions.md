@@ -7,9 +7,11 @@
       - [Actions](#action)
   - [Contexts](#context) `${{ <context> }}`
 
-## [Event](https://docs.github.com/actions/using-workflows/events-that-trigger-workflows)
+## Workflows
 
-## Job
+### [Event](https://docs.github.com/actions/using-workflows/events-that-trigger-workflows)
+
+### Job
 
 - run in _parallel_ by default. (if sequentially, use `needs:`)
 - **Runner** `runs-on:`
@@ -19,20 +21,20 @@
   - [actions/upload-artifact](https://github.com/actions/upload-artifact)
   - [actions/download-artifact](https://github.com/actions/download-artifact)
 
-### Step
+#### Step
 
 - run _sequentially_.
 
-#### [Action](https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions)
+##### [Action](https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions)
 
 Search from [Marketplace](https://github.com/marketplace?type=actions).
 
 - **Action** `uses:`
 - **Script** `run:`
 
-## [Context](https://docs.github.com/actions/learn-github-actions/contexts)
+### [Context](https://docs.github.com/actions/learn-github-actions/contexts)
 
-## [Variable](https://docs.github.com/actions/learn-github-actions/variables)
+### [Variable](https://docs.github.com/actions/learn-github-actions/variables)
 
 - **Environment variables** `env:`
   - Workflow
