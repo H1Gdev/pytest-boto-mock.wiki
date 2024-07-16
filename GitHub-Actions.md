@@ -34,7 +34,7 @@ Search from [Marketplace](https://github.com/marketplace?type=actions).
 
 ## [Variable](https://docs.github.com/actions/learn-github-actions/variables)
 
-- Environment variables
+- **Environment variables** `env:`
   - Workflow
   - Job
   - Step
