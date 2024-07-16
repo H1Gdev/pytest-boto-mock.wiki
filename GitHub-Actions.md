@@ -19,11 +19,11 @@
   - [actions/upload-artifact](https://github.com/actions/upload-artifact)
   - [actions/download-artifact](https://github.com/actions/download-artifact)
 
-## Step
+### Step
 
 - run _sequentially_.
 
-## [Action](https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions)
+#### [Action](https://docs.github.com/actions/using-workflows/workflow-syntax-for-github-actions)
 
 Search from [Marketplace](https://github.com/marketplace?type=actions).
 
