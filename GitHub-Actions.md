@@ -35,9 +35,9 @@ Search from [Marketplace](https://github.com/marketplace?type=actions).
 
 - **Environment** `environment:`
   - [Settings]`/settings/environments`
-- `secrets` (masked)
+- **secrets** (masked) `secrets`
   - [Settings]`/settings/secrets/actions`
-- `vars` (plain)
+- **variables** (plain) `vars`
   - [Settings]`/settings/variables/actions`
 
 ## [Variable](https://docs.github.com/actions/learn-github-actions/variables)
