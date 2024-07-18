@@ -46,3 +46,7 @@ Search from [Marketplace](https://github.com/marketplace?type=actions).
   - Workflow
   - Job
   - Step
+
+## Security
+
+- [Security hardening for GitHub Actions](https://docs.github.com/actions/security-guides/security-hardening-for-github-actions)
