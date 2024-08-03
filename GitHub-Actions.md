@@ -13,9 +13,10 @@
 
 - run in _parallel_ by default. (if sequentially, use `needs:`)
 - **Runner** `runs-on:`
-  - [GitHub-hosted runners](https://docs.github.com/actions/using-github-hosted-runners/about-github-hosted-runners/about-github-hosted-runners)
-    - [actions/runner-images](https://github.com/actions/runner-images)
-    - [Larger runner](https://docs.github.com/actions/using-github-hosted-runners/about-larger-runners)
+  1. [GitHub-hosted runners](https://docs.github.com/actions/using-github-hosted-runners/about-github-hosted-runners/about-github-hosted-runners)
+     - [actions/runner-images](https://github.com/actions/runner-images)
+     - [Larger runner](https://docs.github.com/actions/using-github-hosted-runners/about-larger-runners)
+  2. [Self-hosted runners](https://docs.github.com/actions/hosting-your-own-runners)
 - [Containers](#container)
 - [Permissions](https://docs.github.com/actions/using-jobs/assigning-permissions-to-jobs) `permissions:`
 - **Outputs** `outputs:`
