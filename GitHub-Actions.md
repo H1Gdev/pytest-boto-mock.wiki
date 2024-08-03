@@ -18,6 +18,8 @@
      - [Larger runner](https://docs.github.com/actions/using-github-hosted-runners/about-larger-runners)
   2. [Self-hosted runners](https://docs.github.com/actions/hosting-your-own-runners)
 - [Containers](#container)
+- [Matrix strategy](https://docs.github.com/actions/writing-workflows/choosing-what-your-workflow-does/using-a-matrix-for-your-jobs) `strategy:` `matrix:`
+  - can use variables. `${{ matrix.<name> }}`
 - [Permissions](https://docs.github.com/actions/using-jobs/assigning-permissions-to-jobs) `permissions:`
 - **Outputs** `outputs:`
 - Artifacts
