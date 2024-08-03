@@ -14,6 +14,7 @@
 - run in _parallel_ by default. (if sequentially, use `needs:`)
 - **Runner** `runs-on:`
   - [GitHub-hosted runners](https://docs.github.com/actions/using-github-hosted-runners/about-github-hosted-runners/about-github-hosted-runners)
+- [Containers](#container)
 - [Permissions](https://docs.github.com/actions/using-jobs/assigning-permissions-to-jobs) `permissions:`
 - **Outputs** `outputs:`
 - Artifacts
@@ -21,6 +22,9 @@
   - [actions/download-artifact](https://github.com/actions/download-artifact)
 
 ### Container
+
+- [Jobs in a container](https://docs.github.com/actions/writing-workflows/choosing-where-your-workflow-runs/running-jobs-in-a-container) `container:`
+- [Service containers](https://docs.github.com/actions/using-containerized-services/about-service-containers) `services:`
 
 ### Step
 
