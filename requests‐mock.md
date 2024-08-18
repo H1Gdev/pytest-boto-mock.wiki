@@ -16,6 +16,8 @@
   - [function](https://github.com/jamielennox/requests-mock/issues/241)
     - [source](https://github.com/jamielennox/requests-mock/blob/1.12.1/requests_mock/response.py#L248)
       ```python
+      from urllib.parse import parse_qs
+
       def _callback(request, context, *args, **kwargs):
           # Implementation
       ```
