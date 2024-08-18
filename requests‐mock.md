@@ -17,5 +17,5 @@
     - [source](https://github.com/jamielennox/requests-mock/blob/1.12.1/requests_mock/response.py#L248)
       ```python
       def _callback(request, context, *args, **kwargs):
-          pass
+          # Implementation
       ```
