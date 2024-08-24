@@ -9,6 +9,8 @@
 
 ## Workflow
 
+- [Reusable workflows](https://docs.github.com/actions/sharing-automations/reusing-workflows)
+
 ## [Event](https://docs.github.com/actions/using-workflows/events-that-trigger-workflows)
 
 - Activity types `types:`
