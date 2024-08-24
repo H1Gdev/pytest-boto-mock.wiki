@@ -51,7 +51,7 @@ Search from [Marketplace](https://github.com/marketplace?type=actions).
 
 ##### [Custom actions](https://docs.github.com/actions/sharing-automations/creating-actions/about-custom-actions) 
 
-Reusable.
+Reusable `Steps` like Actions.
 
 - [Docker container actions](https://docs.github.com/actions/sharing-automations/creating-actions/about-custom-actions#docker-container-actions)
 - [JavaScript actions](https://docs.github.com/actions/sharing-automations/creating-actions/about-custom-actions#javascript-actions)
