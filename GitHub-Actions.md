@@ -9,6 +9,9 @@
 
 ## [Event](https://docs.github.com/actions/using-workflows/events-that-trigger-workflows)
 
+- Activity types `types:`
+  - default values ​​are defined for `each event`.
+
 ## Job
 
 - run in _parallel_ by default. (if sequentially, use `needs:`)
