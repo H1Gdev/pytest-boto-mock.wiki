@@ -1,11 +1,13 @@
 # [GitHub Actions](https://docs.github.com/actions)
 
-- **Workflows** `.github/workflows/*.yaml`
+- [Workflows](#workflow) `.github/workflows/*.yaml`
   - [Events](#event) `on:`
   - [Jobs](#job) `jobs:`
     - [Steps](#step) `steps:`
       - [Actions](#action)
   - [Contexts](#context) `${{ <context> }}`
+
+## Workflow
 
 ## [Event](https://docs.github.com/actions/using-workflows/events-that-trigger-workflows)
 
