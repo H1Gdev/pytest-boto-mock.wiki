@@ -1,8 +1,11 @@
 # Development
 
-- [tox](https://tox.wiki/en/latest/)([GitHub](https://github.com/tox-dev/tox))
-- [flake8](https://flake8.pycqa.org/en/latest/)([GitHub](https://github.com/PyCQA/flake8))
-- [pytest](https://docs.pytest.org/en/stable/)([GitHub](https://github.com/pytest-dev/pytest))
+- [tox](https://tox.wiki/en/latest/)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/tox-dev/tox)
+- [flake8](https://flake8.pycqa.org/en/latest/)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/PyCQA/flake8)
+- [pytest](https://docs.pytest.org/en/stable/)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/pytest-dev/pytest)
 
 ## flake8
 
