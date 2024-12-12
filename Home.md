@@ -24,6 +24,14 @@ resource = boto3.resource('s3')
 client = resource.meta.client
 ```
 
+### [Session](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/session.html)
+
+```python
+session = boto3.session.Session()
+```
+- [boto3.session.Session](https://github.com/boto/boto3/blob/develop/boto3/session.py)
+  - [botocore.session.Session](https://github.com/boto/botocore/blob/develop/botocore/session.py)
+
 # Development
 
 - [tox](https://tox.wiki/en/latest/)
