@@ -7,15 +7,16 @@
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/boto/botocore)
     [![Latest](https://img.shields.io/pypi/v/botocore)](https://pypi.org/project/botocore/)
 
-[Clients](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/clients.html)
+## [SDK features](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/index.html#sdk-features)
+
+### [Clients](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/clients.html)
 
 ```python
 client = boto3.client('s3')
 ```
-[botocore.client.BaseClient](https://github.com/boto/botocore/blob/develop/botocore/client.py)
+- [botocore.client.BaseClient](https://github.com/boto/botocore/blob/develop/botocore/client.py)
 
-
-[Resources](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/resources.html)
+### [Resources](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/resources.html)
 
 ```python
 resource = boto3.resource('s3')
