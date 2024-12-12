@@ -7,7 +7,7 @@
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/boto/botocore)
     [![Latest](https://img.shields.io/pypi/v/botocore)](https://pypi.org/project/botocore/)
 
-## [SDK features](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/index.html#sdk-features)
+## [Features](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/index.html#sdk-features)
 
 ### [Clients](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/clients.html)
 
