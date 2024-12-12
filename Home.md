@@ -9,14 +9,14 @@
 
 ## [Features](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/index.html#sdk-features)
 
-### [Clients](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/clients.html)
+### [Clients](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/clients.html) - low-level interface
 
 ```python
 client = boto3.client('s3')
 ```
 - [botocore.client.BaseClient](https://github.com/boto/botocore/blob/develop/botocore/client.py)
 
-### [Resources](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/resources.html)
+### [Resources](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/resources.html) - resources interface
 
 ```python
 resource = boto3.resource('s3')
