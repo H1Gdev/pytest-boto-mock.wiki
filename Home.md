@@ -30,9 +30,13 @@ client = resource.meta.client
 # Default session
 client = boto3.client('s3')
 resource = boto3.resource('s3')
-
+```
+```python
 # Custom session
 session = boto3.session.Session()
+
+client = session.client('s3')
+resource = session.resource('s3')
 ```
 - [boto3.session.Session](https://github.com/boto/boto3/blob/develop/boto3/session.py)
   - [botocore.session.Session](https://github.com/boto/botocore/blob/develop/botocore/session.py)
