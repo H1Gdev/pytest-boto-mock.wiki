@@ -7,6 +7,20 @@
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/boto/botocore)
     [![Latest](https://img.shields.io/pypi/v/botocore)](https://pypi.org/project/botocore/)
 
+[Clients](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/clients.html)
+
+```python
+client = boto3.client('s3')
+```
+
+[Resources](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/resources.html)
+
+```python
+resource = boto3.resource('s3')
+
+client = resource.meta.client
+```
+
 # Development
 
 - [tox](https://tox.wiki/en/latest/)
