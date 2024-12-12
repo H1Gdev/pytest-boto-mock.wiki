@@ -1,11 +1,23 @@
+# Boto3 - AWS SDK for Python
+
+- [Boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/boto/boto3)
+    [![Latest](https://img.shields.io/pypi/v/boto3)](https://pypi.org/project/boto3/)
+- botocore
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/boto/botocore)
+    [![Latest](https://img.shields.io/pypi/v/botocore)](https://pypi.org/project/botocore/)
+
 # Development
 
 - [tox](https://tox.wiki/en/latest/)
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/tox-dev/tox)
+    [![Latest](https://img.shields.io/pypi/v/tox)](https://pypi.org/project/tox/)
 - [flake8](https://flake8.pycqa.org/en/latest/)
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/PyCQA/flake8)
+    [![Latest](https://img.shields.io/pypi/v/flake8)](https://pypi.org/project/flake8/)
 - [pytest](https://docs.pytest.org/en/stable/)
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/pytest-dev/pytest)
+    [![Latest](https://img.shields.io/pypi/v/pytest)](https://pypi.org/project/pytest/)
 
 ## flake8
 
