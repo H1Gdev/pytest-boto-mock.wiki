@@ -27,6 +27,11 @@ client = resource.meta.client
 ### [Session](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/session.html)
 
 ```python
+# Default session
+client = boto3.client('s3')
+resource = boto3.resource('s3')
+
+# Custom session
 session = boto3.session.Session()
 ```
 - [boto3.session.Session](https://github.com/boto/boto3/blob/develop/boto3/session.py)
