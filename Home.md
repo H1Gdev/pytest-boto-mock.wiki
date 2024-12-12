@@ -23,6 +23,7 @@ resource = boto3.resource('s3')
 
 client = resource.meta.client
 ```
+- will not add new features.
 
 ### [Session](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/session.html)
 
