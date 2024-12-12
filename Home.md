@@ -16,7 +16,7 @@ client = boto3.client('s3')
 ```
 - [botocore.client.BaseClient](https://github.com/boto/botocore/blob/develop/botocore/client.py)
 
-### [Resources](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/resources.html) - resources interface
+### [Resources](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/resources.html) - resource interface
 
 ```python
 resource = boto3.resource('s3')
