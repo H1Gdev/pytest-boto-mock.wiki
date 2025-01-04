@@ -3,7 +3,7 @@
 - [requests-mock](https://requests-mock.readthedocs.io/)
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/jamielennox/requests-mock)
     [![Latest Version](https://img.shields.io/pypi/v/requests-mock.svg)](https://pypi.org/project/requests-mock/)
-- [requests](https://requests.readthedocs.io/)
+- [Requests](https://requests.readthedocs.io/)
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/psf/requests)
     [![Latest Version](https://img.shields.io/pypi/v/requests.svg)](https://pypi.org/project/requests/)
 
