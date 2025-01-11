@@ -66,7 +66,7 @@ from botocore.stub import Stubber, ANY
 
 client = boto3.client('s3')
 
-with Stubber(s3) as stubber:
+with Stubber(client) as stubber:
     # Stub is activated.
     expected_params = {'Bucket': ANY}
     stubber.add_response('list_objects', response, expected_params)
