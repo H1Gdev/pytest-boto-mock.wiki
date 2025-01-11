@@ -42,6 +42,48 @@ resource = session.resource('s3')
 - [boto3.session.Session](https://github.com/boto/boto3/blob/develop/boto3/session.py)
   - [botocore.session.Session](https://github.com/boto/botocore/blob/develop/botocore/session.py)
 
+## Stub
+
+### [Stubber](https://botocore.amazonaws.com/v1/documentation/api/latest/reference/stubber.html)
+
+```python
+from botocore.stub import Stubber, ANY
+
+client = boto3.client('s3')
+stubber = Stubber(client)
+
+expected_params = {'Bucket': ANY}
+stubber.add_response('list_objects', response, expected_params)
+stubber.activate()
+
+# Stub is activated.
+
+stubber.deactivate()
+```
+
+```python
+from botocore.stub import Stubber, ANY
+
+client = boto3.client('s3')
+
+with Stubber(s3) as stubber:
+    # Stub is activated.
+    expected_params = {'Bucket': ANY}
+    stubber.add_response('list_objects', response, expected_params)
+```
+
+```python
+from botocore.stub import Stubber, ANY
+
+client = boto3.client('s3')
+stubber = Stubber(client)
+
+with stubber:
+    # Stub is activated.
+    expected_params = {'Bucket': ANY}
+    stubber.add_response('list_objects', response, expected_params)
+```
+
 # Development
 
 - [tox](https://tox.wiki/en/latest/)
