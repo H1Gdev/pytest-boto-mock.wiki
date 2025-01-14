@@ -46,6 +46,8 @@ resource = session.resource('s3')
 
 ### [Stubber](https://botocore.amazonaws.com/v1/documentation/api/latest/reference/stubber.html)
 
+#### function call
+
 ```python
 from botocore.stub import Stubber, ANY
 
@@ -60,6 +62,8 @@ stubber.activate()
 
 stubber.deactivate()
 ```
+
+#### `with` statement
 
 ```python
 from botocore.stub import Stubber, ANY
