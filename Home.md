@@ -132,7 +132,9 @@ pip install pytest-only
 
 ## [Shields.io](https://shields.io/)
 
-- [PyPI - Version](https://shields.io/badges/py-pi-version)
+- PyPI
+  - [PyPI - Version](https://shields.io/badges/py-pi-version)
+  - [PyPI - License](https://shields.io/badges/py-pi-license)
 
 ## Mock
 
