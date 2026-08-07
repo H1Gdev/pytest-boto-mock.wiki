@@ -14,6 +14,14 @@ datetime.datetime.now(datetime.timezone.utc)
 # Naive
 datetime.datetime.now()
 # datetime.datetime(2026, 8, 7, 11, 52, 40, 6500)
+
+
+# Naive to Aware
+datetime.datetime.now().astimezone()
+# datetime.datetime(2026, 8, 7, 11, 52, 40, 6500, tzinfo=datetime.timezone(datetime.timedelta(seconds=32400), 'JST'))
+
+datetime.datetime.now().astimezone(datetime.timezone.utc)
+# datetime.datetime(2026, 8, 7, 2, 52, 40, 6500, tzinfo=datetime.timezone.utc)
 ```
 
 # command line
