@@ -1,4 +1,4 @@
-# date, time
+# `date` and `time`
 
 ## [datetime](https://docs.python.org/library/datetime.html)
 
