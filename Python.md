@@ -1,4 +1,20 @@
-# Command line
+# date, time
+
+## [datetime](https://docs.python.org/library/datetime.html)
+
+```python
+import datetime
+
+# Aware
+datetime.datetime.now(datetime.timezone.utc)
+# datetime.datetime(2026, 8, 7, 2, 52, 40, 6500, tzinfo=datetime.timezone.utc)
+
+# Naive
+datetime.datetime.now()
+# datetime.datetime(2026, 8, 7, 11, 52, 40, 6500)
+```
+
+# command line
 
 ```python
 import argparse
