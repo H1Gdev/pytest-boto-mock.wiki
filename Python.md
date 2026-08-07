@@ -6,6 +6,8 @@
 import datetime
 
 # Aware
+# - recommended
+# - has timezone data in tzinfo.
 datetime.datetime.now(datetime.timezone.utc)
 # datetime.datetime(2026, 8, 7, 2, 52, 40, 6500, tzinfo=datetime.timezone.utc)
 
