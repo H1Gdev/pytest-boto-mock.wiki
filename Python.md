@@ -5,14 +5,14 @@
 ```python
 import datetime
 
-# Aware
+# [Aware]
 # - recommended
 # - has timezone data in tzinfo.
 datetime.datetime.now(datetime.timezone.utc)
 # datetime.datetime(2026, 8, 7, 2, 52, 40, 6500, tzinfo=datetime.timezone.utc)
 # 2026-08-07 02:52:40.006500+00:00
 
-# Naive
+# [Naive]
 datetime.datetime.now()
 # datetime.datetime(2026, 8, 7, 11, 52, 40, 6500)
 # 2026-08-07 11:52:40.006500
