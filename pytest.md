@@ -1,5 +1,48 @@
 # pytest
 
+- [pytest](https://docs.pytest.org/)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/pytest-dev/pytest)
+    [![Latest Version](https://img.shields.io/pypi/v/pytest.svg)](https://pypi.org/project/pytest/)
+
+## [Plugin](https://docs.pytest.org/en/stable/reference/plugin_list.html)
+
+### Report
+
+- [pytest-cov](https://pytest-cov.readthedocs.io/)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/pytest-dev/pytest-cov)
+    [![Latest Version](https://img.shields.io/pypi/v/pytest-cov.svg)](https://pypi.org/project/pytest-cov/)
+- [pytest-html](https://pytest-html.readthedocs.io/)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/pytest-dev/pytest-html)
+    [![Latest Version](https://img.shields.io/pypi/v/pytest-html.svg)](https://pypi.org/project/pytest-html/)
+
+### Mark
+
+- pytest-only
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/theY4Kman/pytest-only)
+    [![Latest Version](https://img.shields.io/pypi/v/pytest-only.svg)](https://pypi.org/project/pytest-only/)
+
+### Environment
+
+- pytest-env
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/pytest-dev/pytest-env)
+    [![Latest Version](https://img.shields.io/pypi/v/pytest-env.svg)](https://pypi.org/project/pytest-env/)
+
+### Mock
+
+- [pytest-mock](https://pytest-mock.readthedocs.io/)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/pytest-dev/pytest-mock)
+    [![Latest Version](https://img.shields.io/pypi/v/pytest-mock.svg)](https://pypi.org/project/pytest-mock/)
+- [requests-mock](#requests-mock)
+
+### Process
+
+- [pytest-forked](https://pytest-html.readthedocs.io/)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/pytest-dev/pytest-forked)
+    [![Latest Version](https://img.shields.io/pypi/v/pytest-forked.svg)](https://pypi.org/project/pytest-forked/)
+- [pytest-xdist](https://pytest-xdist.readthedocs.io/)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/pytest-dev/pytest-xdist)
+    [![Latest Version](https://img.shields.io/pypi/v/pytest-xdist.svg)](https://pypi.org/project/pytest-xdist/)
+
 # requests-mock
 
 - [requests-mock](https://requests-mock.readthedocs.io/)
