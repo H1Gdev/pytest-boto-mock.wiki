@@ -36,7 +36,7 @@
 
 ### Process
 
-- [pytest-forked](https://pytest-html.readthedocs.io/)
+- pytest-forked
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/pytest-dev/pytest-forked)
     [![Latest Version](https://img.shields.io/pypi/v/pytest-forked.svg)](https://pypi.org/project/pytest-forked/)
 - [pytest-xdist](https://pytest-xdist.readthedocs.io/)
