@@ -23,6 +23,9 @@
 - [pytest-mock](https://pytest-mock.readthedocs.io/)
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/pytest-dev/pytest-mock)
     [![Latest Version](https://img.shields.io/pypi/v/pytest-mock.svg)](https://pypi.org/project/pytest-mock/)
+- pytest-boto-mock
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/H1Gdev/pytest-boto-mock)
+    [![Latest Version](https://img.shields.io/pypi/v/pytest-boto-mock.svg)](https://pypi.org/project/pytest-boto-mock/)
 - [requests-mock](#requests-mock)
 
 ### Process
