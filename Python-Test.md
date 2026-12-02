@@ -4,6 +4,35 @@
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/pytest-dev/pytest)
     [![Latest Version](https://img.shields.io/pypi/v/pytest.svg)](https://pypi.org/project/pytest/)
 
+## Points
+
+### Options
+
+- `--fixtures`
+- `--collect-only`
+
+### [Indirect parametrization](https://docs.pytest.org/en/stable/example/parametrize.html#indirect-parametrization)
+
+```python
+@pytest.fixture
+def fixt(request):
+    if hasattr(request, 'param'):
+        # Indirect
+        return request.param
+    else:
+        # or not
+        return 3
+
+
+@pytest.mark.parametrize('fixt', [0, 1, 2], indirect=True)
+def test_indirect(fixt):
+    assert fixt < 3
+
+
+def test_not_indirect(fixt):
+    assert fixt == 3
+```
+
 ## [Plugin](https://docs.pytest.org/en/stable/reference/plugin_list.html)
 
 ### Environment
