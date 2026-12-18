@@ -31,12 +31,15 @@ datetime.datetime.now().astimezone(datetime.timezone.utc)
 # Exception
 
 ```python
-a = Exception # class
-b = Exception() # instance
+a = RuntimeError # class
+b = RuntimeError() # instance
+
+issubclass(a, Exception) # True
+isinstance(b, Exception) # True
 
 # Raising an instance.
-raise Exception() 
-raise Exception # Calls Exception() implicitly.
+raise RuntimeError() 
+raise RuntimeError # Calls RuntimeError() implicitly.
 ```
 
 # command line
