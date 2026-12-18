@@ -28,6 +28,17 @@ datetime.datetime.now().astimezone(datetime.timezone.utc)
 # 2026-08-07 02:52:40.006500+00:00
 ```
 
+# Exception
+
+```python
+a = Exception # class
+b = Exception() # instance
+
+# Raising an instance.
+raise Exception() 
+raise Exception # Calls Exception() implicitly.
+```
+
 # command line
 
 ```python
